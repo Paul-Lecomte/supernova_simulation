@@ -1,4 +1,5 @@
 <!-- PROJECT TITLE & BADGES -->
+
 <p align="center">
   <img src="public/supernova.svg" alt="Logo" width="120" />
 </p>
